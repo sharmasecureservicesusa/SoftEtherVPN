@@ -1,11 +1,7 @@
 name: Build Source Release
 
 # Trigger whenever a release is created
-on:
-  release:
-    types:
-      - created
-
+on: workflow_dispatch
 jobs:
   build:
     name: build
